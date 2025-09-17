@@ -1,0 +1,28 @@
+# Maven/Gradle build dirs
+/target/
+/build/
+
+# IDE files
+*.iml
+.idea/
+*.ipr
+*.iws
+*.class
+*.project
+*.classpath
+*.settings/
+
+# OS/Editor junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Java / Spring specific
+*.jar
+*.war
+*.ear
+
+# Others
+node_modules/
